@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minecraft Resource Pack</title>
+    <style>
+        body {
+            background-color: #f5f5dc; /* light beige background */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 100px;
+        }
+        h1 {
+               font-size: 90px;
+            color: #228b22; /* green heading */
+        }
+        p {
+            font-size: 50px;
+            color: #333;
+        }
+        .image-container {
+            margin-top: 60px;
+        }
+        img {
+            width: 200px;
+            margin-top: 10px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>Minecraft Resource Pack</h1>
+    <p>Click on the image to download 10 best resource pack for MCPE</p>
+
+    <!-- First clickable image -->
+    <div class="image-container">
+        <a href="https://www.mediafire.com/file/srqt6jm19q9vkrj/MINECRAFT_RESOURCES.mcaddon/file" target="_blank">
+            <img src="{{ url_for('static', filename='images/resourcepack.jpg') }}" alt="Minecraft Resource Pack">
+        </a>
+    </div>
+
+    <!-- Second clickable image -->
+    <div class="image-container">
+        <p>Click on the image to download Minecraft patch version</p>
+        <a href="https://www.mediafire.com/file/8t0my2vrqb45b2k/MCPE-Patched-No-Music-64bit-32bit-1.21.130.apk/file" target="_blank">
+            <img src="{{ url_for('static', filename='images/patch.jpg') }}" alt="Minecraft Patch">
+        </a>
+    </div>
+</body>
+</html>
+       <p>Credit to not pro yt if you encounter some error to download packs so please refresh this site and your problem will be solve enjoy your 10 packs</p> 
